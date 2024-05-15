@@ -1,5 +1,5 @@
-**Introducing plugins to add dependencies**  
-In Project Add the required module to ProjectBuild.cs:  
+**引入插件并添加依赖项**  
+在“项目”中将所需模块添加到 ProjectBuild.cs:
 ```  
 using UnrealBuildTool;
 public class MySqlConnector : ModuleRules
@@ -14,7 +14,7 @@ public class MySqlConnector : ModuleRules
 	}
 }
 ```  
-**Add code to uprojrct**
+**向项目中添加代码**
 ``` 
 {
 	"FileVersion": 3,
@@ -43,14 +43,14 @@ public class MySqlConnector : ModuleRules
 	]
 }
 ```
-**Init MysqlConnectorTools Connection**
+**初始化MysqlConnectorTools连接**
 ![Init Connection](https://raw.githubusercontent.com/664235822/MySqlConnectorExamples/main/Wiki/Init.png)
 
-**Insert,Update,Delete Sql Arrays Blueprint Method**
+**插入、更新、删除Sql列表蓝图方法的实现**
 ![Execute Sql Arrays](https://raw.githubusercontent.com/664235822/MySqlConnectorExamples/main/Wiki/ExecuteSqlArrays.png)
 
-**Insert,Update,Delete Sql Blueprint Method**
+**插入、更新、删除Sql列表蓝图方法的实现**
 ![Execute Sql](https://raw.githubusercontent.com/664235822/MySqlConnectorExamples/main/Wiki/ExecuteSql.png)
 
-**Query and Query Callback Blueprint Method**
+**查询和查询回调函数方法的实现**
 ![Query Sql](https://raw.githubusercontent.com/664235822/MySqlConnectorExamples/main/Wiki/QuerySql.png)
