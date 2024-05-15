@@ -1,8 +1,5 @@
----
-MySqlConnectorTools C++ Wifi English Version
----
 
-# MySqlConnectorToolsWiki C++Project Documents
+# MySqlConnectorToolsWiki C++ Project Documents
 **Introducing plugins to add dependencies**  
 In Project Add the required module to ProjectBuild.cs:  
 ```  
