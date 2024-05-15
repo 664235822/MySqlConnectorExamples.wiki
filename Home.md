@@ -12,3 +12,7 @@
 * If the plug-in encounters any bugs, please raise them in the issues, and we will conduct version iteration as soon as possible
 
 * 插件如果遇到任何bug请在issues中提出，我们会第一时间进行版本迭代
+
+* Although the sample project is a GPL3.0 license, the plug-ins purchased by Unreal Mall are available for use in a commercial environment and are not subject to any GPL3.0 license
+
+* 示例项目虽然是GPL3.0许可证，但是虚幻商城购买的插件是可用于商业环境的，不受GPL3.0许可证的任何约束
