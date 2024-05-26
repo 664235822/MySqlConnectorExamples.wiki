@@ -3,7 +3,7 @@
 
 * The MySQL database connection plugin tool has implemented TCP persistent connections, connection pooling, multithreading, asynchronous calls, and multi-statement transaction execution. It supports both Blueprint and C++ invocations, making it more stable and powerful than other MySQL tools available on the market. It is suitable for large-scale online game development.
 
-* * If Engine modules cannot be compiled at runtime. Please build through your IDE. Please move the plugin from the Engine "{Engine}\Engine\Plugins\Marketplace\MySQLConnectorTools" to the Project directory "{Project}\Plugins\MySQLConnectorTools\" recompile
+* If Engine modules cannot be compiled at runtime. Please build through your IDE. Please move the plugin from the Engine "{Engine}\Engine\Plugins\Marketplace\MySQLConnectorTools" to the Project directory "{Project}\Plugins\MySQLConnectorTools\" recompile
 
 * When using plug-ins, All dll files under "{Project}\Plugins\MySQLConnectorTools\Source\ThirdParty\MysqlConnectorCpp\lib" need to be copied to "{Project}\Binaries\Win64" Or Unreal Engine won't run. Same thing with the package
 
