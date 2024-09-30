@@ -54,3 +54,6 @@ public class MySqlConnector : ModuleRules
 
 **查询和查询回调函数方法的实现**
 ![Query Sql](https://raw.githubusercontent.com/664235822/MySqlConnectorExamples/main/Wiki/QuerySql.png)
+
+**游戏结束时关闭连接**
+![Close Connection](https://raw.githubusercontent.com/664235822/MySqlConnectorExamples/main/Wiki/Close.png)
