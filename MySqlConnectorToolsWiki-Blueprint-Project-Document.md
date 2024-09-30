@@ -54,3 +54,6 @@ public class MySqlConnector : ModuleRules
 
 **Query and Query Callback Blueprint Method**
 ![Query Sql](https://raw.githubusercontent.com/664235822/MySqlConnectorExamples/main/Wiki/QuerySql.png)
+
+**Close MysqlConnectorTools when Destroyed**
+![Close Connection](https://raw.githubusercontent.com/664235822/MySqlConnectorExamples/main/Wiki/Close.png)
