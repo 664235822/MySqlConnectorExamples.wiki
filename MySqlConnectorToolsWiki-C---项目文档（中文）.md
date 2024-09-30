@@ -259,3 +259,17 @@ void AMySqlConnectorGameMode::MySQL_Query_Callback(const bool IsSuccess)
 	}
 }
 ```
+
+***游戏结束时关闭连接***
+```
+virtual void Destroyed() override;
+```
+
+```
+void AMySqlConnectorGameMode::Destroyed()
+{
+	MysqlConnectManager->Close();
+	
+	Super::Destroyed();
+}
+```
