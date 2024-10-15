@@ -50,7 +50,7 @@ public class MySqlConnector : ModuleRules
 **Add Database Connection Manager**
  ```
 UPROPERTY(BlueprintReadWrite)
-UConnectionPoolManager* MysqlConnectManager; //MySQL Connection Manager
+UMySqlConnectionSubSystem* MysqlConnectManager; //mysql connect manager
  ```
 **Connect to database**
 ```
@@ -70,7 +70,7 @@ void AMySqlConnectorGameMode::InitMysqlConnectManager(bool CreateInstance)
 {
 	if (CreateInstance)
 	{
-		MysqlConnectManager = NewObject<UConnectionPoolManager>();
+                MysqlConnectManager = GetGameInstance()->GetSubsystem<UMySqlConnectionSubSystem>();
 		MysqlConnectManager->Init("127.0.0.1", 3306,
 								  "root", "123456",
 								  "dbname", 1024,
